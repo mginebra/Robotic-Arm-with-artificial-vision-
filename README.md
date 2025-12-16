@@ -23,5 +23,4 @@ It is intended to be used together with the Python controller in this repository
 
 3. robotic_arm_controller.py: This Python script provides an interactive keyboard-based controller for the robotic arm via serial communication.
 It supports three features: Real-time manual control, Movement recording and Automatic playback.
-
-4. Robotic Arm Test.mp4: This is a demonstration of the robotic arm playing checkers using computer vision to detect the board state and guide its movements.
+4. Checkers: This project provides several scripts that enable autonomous control of a robotic arm playing checkers, using computer vision to interpret the board and guide its movements.
